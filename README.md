@@ -13,6 +13,10 @@ Mahdy F., Binzafrah F., Elsawy O. "Digital cultural intelligence and its role in
 [doi:10.1371/journal.pone.0342645](https://doi.org/10.1371/journal.pone.0342645) ·
 [Europe PMC](https://europepmc.org/article/PMC/PMC12904368).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The Supporting Information lists "S2 File fsQCA.(XLSX)". The workbook has one sheet with 208 respondent rows and 13 columns: Sector, Country, Gender, Role and nine scores. The paper's analysis uses fuzzy-set qualitative comparative analysis (fsQCA) on a "seven-point Likert scale".
@@ -184,7 +188,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding statement). "the Deanship of Research and Graduate Studies at King Khalid University, KSA, for funding this work through .(General Research Project under grant number (GRP/5/46) -2025. The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
