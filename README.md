@@ -38,6 +38,8 @@ No sentence in the Methods, the captions or the data availability statement ment
 The whole sheet is reproduced by this program (Python/NumPy; legacy seeding):
 
 ```python
+import numpy as np
+
 rs = np.random.RandomState(42)                       # = np.random.seed(42)
 country = rs.choice(["Saudi Arabia", "UAE", "Oman", "Qatar"], 208)
 gender  = rs.choice(["Female", "Male"], 208, p=[0.45, 0.55])
